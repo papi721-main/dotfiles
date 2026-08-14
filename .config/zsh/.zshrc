@@ -106,7 +106,7 @@ alias mysql='mariadb'
 # Developer aliases
 alias dev="cd $DEV/"
 alias dev_sandbox='ssh papi721@192.168.122.69'
-alias boots="cd $BOOTS"
+alias boots="cd $BOOTS & conda activate boots 2> /dev/null"
 
 # Java aliases
 alias run_java="$DEV/tools/terminal/run_java.sh"
