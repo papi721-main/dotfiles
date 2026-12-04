@@ -10,19 +10,16 @@
  *
  * Return: pointer to the first occurrence of the substring, NULL otherwise
  */
-char *_strstr(char *haystack, char *needle)
-{
+char* _strstr(char* haystack, char* needle) {
 	char *h = haystack, *n = needle;
 
-	if (haystack != NULL && needle != NULL)
-	{
+	if (haystack != NULL && needle != NULL) {
 		dprintf(STDOUT_FILENO, "Hello World");
 		/* If `needle` is empty, return haystack */
 		if (*needle == '\0')
 			return (haystack);
 		/* Now search for `needle`, in the `haystack` */
-		while (*haystack != '\0')
-		{
+		while (*haystack != '\0') {
 			while (*h != '\0' && *n != '\0')
 				if (*(h++) != *(n++))
 					break;
@@ -43,10 +40,9 @@ char *_strstr(char *haystack, char *needle)
  *
  * Return: 0 on success or 1 on failure
  */
-int main(void)
-{
-	char *str = "Hi world, this editor is amazing!!!";
-	char *key = "amazing";
+int main(void) {
+	char* str = "Hi world, this editor is amazing!!!";
+	char* key = "amazing";
 
 	printf("str: %s\n", str);
 	printf("key: %s\n", key);
