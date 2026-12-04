@@ -76,7 +76,7 @@ BOOTS="$HOME/Files/0_Projects/Boots"
 # System aliases
 # alias ls='ls --color=auto -l'
 # alias l='ls --color=auto -l'
-alias ls='lsd -l'
+alias ls='lsd'
 alias grep='grep --color=auto'
 alias pacman='pacman --color auto'
 alias yay="yay --batchinstall --sudoloop --aur --color=always"
